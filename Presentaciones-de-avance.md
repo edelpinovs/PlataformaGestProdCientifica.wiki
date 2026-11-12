@@ -5,7 +5,7 @@ Entregas del Equipo #1 en la Maestría en Ingeniería de Software (CUValles, Ude
 | # | Entrega | Contenido | Archivo |
 |---|---|---|---|
 | 2.ª | **Segunda presentación de avances: plan de pruebas** | Automatización de pruebas: qué es, beneficios, qué automatizar y cuándo no, tipos de pruebas, herramientas y 10 casos de prueba aplicados a la PGPC (AT-01 a AT-10) | [`Segunda_presentacion_avances_plan_de_pruebas.pdf`](https://github.com/edelpinovs/PlataformaGestProdCientifica/blob/main/docs/entregas/Segunda_presentacion_avances_plan_de_pruebas.pdf) |
-| 3.ª | **Tercera presentación de avances** | Estado del proyecto: resumen ejecutivo, avance por módulo, lo que ya hace la plataforma, calidad del proceso, pruebas, riesgos y ruta hasta la integración | Se publica cuando el equipo lo decida |
+| 3.ª | **Tercera presentación de avances** | Estado del proyecto: resumen ejecutivo, avance por módulo, lo que ya hace la plataforma, calidad del proceso, pruebas, riesgos y ruta hasta la integración | [PDF](https://github.com/edelpinovs/PlataformaGestProdCientifica/blob/main/docs/entregas/Tercera_presentacion_avances.pdf) · [PPTX](https://github.com/edelpinovs/PlataformaGestProdCientifica/blob/main/docs/entregas/Tercera_presentacion_avances.pptx) |
 
 ## Resumen de la tercera presentación (corte del 8 de noviembre)
 
