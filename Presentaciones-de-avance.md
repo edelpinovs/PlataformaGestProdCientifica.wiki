@@ -9,7 +9,7 @@ Entregas del Equipo #1 en la Maestría en Ingeniería de Software (CUValles, Ude
 
 ## Resumen del tercer avance (corte del 8 de noviembre)
 
-- **613 pruebas automáticas** en 53 archivos (antes 55) y **55.4 %** de cobertura de líneas (antes 25.4 %); las reglas de negocio llegan al 94 %, las pantallas y acciones al 21 %.
+- **613 pruebas automáticas** en 53 archivos (antes 55 pruebas) y **55.4 %** de cobertura de líneas (antes 25.4 %); las reglas de negocio llegan al 94 %, las pantallas y acciones al 21 %.
 - **45 de 58 casos** de prueba ejecutados, 41 aprobados; **18 de 30 RF** con su issue cerrado.
 - **31 defectos** encontrados según ISO/IEC 25010, ninguno de severidad alta abierto; quedan 9 pendientes.
 - Lo que falta probar depende de funcionalidad aún en desarrollo: cruce de convocatorias (RF-017 a 019), PRODEP (RF-008 a 011) y reportes y exportación.
