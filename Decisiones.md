@@ -62,4 +62,4 @@ D-206 y D-212 quedaron `reemplazadas` (por D-008 y D-114).
 
 ## Esta wiki
 
-Acordado el 12 de noviembre de 2026: la wiki sirve de **mapa y guía de entrada**, las decisiones y el seguimiento se escriben primero en `docs/`, y la wiki los enlaza. Pendiente de registrar como entrada en `docs/DECISIONES.md`. Detalle en [Cómo mantener la wiki](Como-mantener-la-wiki).
+Acordado el 12 de noviembre de 2026: la wiki sirve de **mapa y guía de entrada**, las decisiones y el seguimiento se escriben primero en `docs/`, y la wiki los enlaza. Registrado como **D-221** en `docs/DECISIONES.md`. Detalle en [Cómo mantener la wiki](Como-mantener-la-wiki).
