@@ -1,8 +1,8 @@
 # Vigencias y reportes (M7)
 
-**Estado: por iniciar** · RF-026 a 030 (0/5) · liberación del SDD: **30 de noviembre**, con congelamiento de funcionalidades ese día · responsable I8, con apoyo de I1 · código en `src/app/reportes/` y `src/modules/reportes/` · acceso: Administrador y Coordinación.
+**Estado: completo** · RF-026 a 030 (5/5 con su issue cerrado) · liberación del SDD: **30 de noviembre**, con congelamiento de funcionalidades ese día · responsable I8, con apoyo de I1 · código en `src/app/reportes/` y `src/modules/reportes/` · acceso: Administrador y Coordinación.
 
-Es el módulo que **depende de todos los demás**. Hoy existe la regla del semáforo, su prueba y el panel de resumen del inicio.
+Es el módulo que **depende de todos los demás**. Ya están el semáforo, el reporte de convocatoria anual, la matriz para acreditación, el reporte completo, los resultados de publicaciones y la exportación a Excel y PDF. Esta página conserva la descripción de noviembre; su detalle se actualiza en la siguiente fase.
 
 | RF | Qué pide | Issue |
 |---|---|---|

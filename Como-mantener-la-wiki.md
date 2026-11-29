@@ -26,8 +26,27 @@ La wiki de GitHub es un repositorio aparte (`PlataformaGestProdCientifica.wiki.g
 1. Edita en el navegador (*Wiki › Edit*) o clona `https://github.com/edelpinovs/PlataformaGestProdCientifica.wiki.git`.
 2. Nombres de archivo con guiones y sin acentos (`Modulo-Validacion.md`); el título visible lleva acentos.
 3. Enlaces entre páginas con `[Texto](Nombre-del-archivo)` sin la extensión `.md`.
-4. Las páginas con cifras llevan su fecha de corte. Al actualizarlas, cambia la fecha.
+4. Las páginas con cifras llevan su fecha de corte. Las cifras se actualizan con `npm run wiki:cifras` (marcas `<!-- cifra:… -->`); no las edites a mano.
 5. Si cambias una decisión de cómo se usa la wiki, regístralo en `docs/DECISIONES.md`.
+
+## Cifras con un solo comando
+
+Las cifras de las páginas (RF, issues, PR, pruebas, modelos, decisiones, fechas) llevan una marca que el script reemplaza:
+
+```
+<!-- cifra:prIntegrados -->339<!-- /cifra -->
+```
+
+Desde el repositorio, con un clon de la wiki al lado:
+
+```bash
+git clone https://github.com/edelpinovs/PlataformaGestProdCientifica.wiki.git ../PlataformaGestProdCientifica.wiki
+npm run wiki:cifras                    # cuenta (incluye correr las pruebas) y escribe en la wiki
+npm run wiki:cifras -- --solo-mostrar  # solo imprime las cifras
+git -C ../PlataformaGestProdCientifica.wiki diff   # revisa antes de subir
+```
+
+El script **no hace commit ni push**: la wiki es pública y no pasa por revisión, así que la subes tú después de mirar el diff. Necesita la CLI `gh` con sesión. Claves disponibles: `fecha`, `semana`, `totalSemanas`, `diasIntegracion`, `rfCerrados`, `rfTotal`, `issuesCerrados`, `issuesAbiertos`, `issuesTotal`, `prIntegrados`, `pruebas`, `pruebasVerdes`, `archivosConPruebas`, `estadoPruebas`, `archivosPrueba`, `registrosPrueba`, `modelos`, `decisiones`, `ultimaDecision`, `decisionesVigentes` y `decisionesPendientes`.
 
 ## Qué se actualiza y cuándo
 

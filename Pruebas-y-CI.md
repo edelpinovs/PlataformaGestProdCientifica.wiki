@@ -1,8 +1,8 @@
 # Pruebas y CI
 
-## Estado al 12 de noviembre de 2026
+## Estado al <!-- cifra:fecha -->29 de noviembre de 2026<!-- /cifra -->
 
-**768 pruebas en 66 archivos, todas en verde** (Vitest). Cada regla de negocio del RF lleva su prueba junto al código: `src/modules/<módulo>/<archivo>.test.ts`.
+**<!-- cifra:pruebas -->2,073<!-- /cifra --> pruebas en <!-- cifra:archivosConPruebas -->172<!-- /cifra --> archivos, <!-- cifra:estadoPruebas -->1 falla<!-- /cifra -->** (Vitest). Cada regla de negocio del RF lleva su prueba junto al código: `src/modules/<módulo>/<archivo>.test.ts`.
 
 ```bash
 npm test                 # todas
@@ -39,7 +39,7 @@ Workflow `verificar` (`.github/workflows/ci.yml`), en cada pull request y en cad
 
 ## Pruebas manuales documentadas
 
-Cada PR revisado deja un **registro de prueba** en [`docs/pruebas/`](https://github.com/edelpinovs/PlataformaGestProdCientifica/tree/main/docs/pruebas) (59 archivos), con lo probado, el dictamen y los puntos abiertos. El resumen por PR está en [Estado y seguimiento](Estado-y-seguimiento).
+Cada PR revisado deja un **registro de prueba** en [`docs/pruebas/`](https://github.com/edelpinovs/PlataformaGestProdCientifica/tree/main/docs/pruebas) (<!-- cifra:registrosPrueba -->178<!-- /cifra --> archivos), con lo probado, el dictamen y los puntos abiertos. El resumen por PR está en [Estado y seguimiento](Estado-y-seguimiento).
 
 ## Plan de pruebas automatizadas (Tarea 04) frente a la realidad
 

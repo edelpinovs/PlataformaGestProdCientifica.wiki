@@ -8,15 +8,16 @@ Plataforma web para gestionar la producción científica y los reconocimientos (
 
 > **Cómo se usa esta wiki.** Es un mapa y una guía de entrada. Las fuentes de verdad viven en el repositorio y pasan por pull request: [`docs/DECISIONES.md`](https://github.com/edelpinovs/PlataformaGestProdCientifica/blob/main/docs/DECISIONES.md), [`docs/SEGUIMIENTO.md`](https://github.com/edelpinovs/PlataformaGestProdCientifica/blob/main/docs/SEGUIMIENTO.md), [`AGENTS.md`](https://github.com/edelpinovs/PlataformaGestProdCientifica/blob/main/AGENTS.md) y [`docs/`](https://github.com/edelpinovs/PlataformaGestProdCientifica/tree/main/docs). Si algo de aquí contradice esos archivos, mandan los archivos. Ver [Cómo mantener la wiki](Como-mantener-la-wiki).
 
-## Estado al 12 de noviembre de 2026 (semana 10 de 14)
+## Estado al <!-- cifra:fecha -->29 de noviembre de 2026<!-- /cifra --> (semana <!-- cifra:semana -->12<!-- /cifra --> de <!-- cifra:totalSemanas -->14<!-- /cifra -->)
 
 | Indicador | Valor |
 |---|---|
-| Requisitos funcionales con su issue cerrado | **18 de 30** (60 %) |
-| Issues cerrados | 53 de 78 |
-| Pull requests integrados | 115 |
-| Pruebas automatizadas | 768 en 66 archivos, todas en verde |
-| Integración final | **9 de diciembre de 2026** |
+| Requisitos funcionales con su issue cerrado | **<!-- cifra:rfCerrados -->30<!-- /cifra --> de <!-- cifra:rfTotal -->30<!-- /cifra -->** |
+| Issues cerrados | <!-- cifra:issuesCerrados -->136<!-- /cifra --> de <!-- cifra:issuesTotal -->148<!-- /cifra --> (<!-- cifra:issuesAbiertos -->12<!-- /cifra --> abiertos) |
+| Pull requests integrados | <!-- cifra:prIntegrados -->339<!-- /cifra --> |
+| Pruebas automatizadas | <!-- cifra:pruebas -->2,073<!-- /cifra --> en <!-- cifra:archivosConPruebas -->172<!-- /cifra --> archivos (<!-- cifra:estadoPruebas -->1 falla<!-- /cifra -->) |
+| Decisiones registradas | <!-- cifra:decisiones -->145<!-- /cifra --> (<!-- cifra:decisionesPendientes -->32<!-- /cifra --> pendientes de acordar) |
+| Integración final | **9 de diciembre de 2026** (faltan <!-- cifra:diasIntegracion -->10<!-- /cifra --> días) |
 
 Detalle por módulo en [Estado y seguimiento](Estado-y-seguimiento).
 

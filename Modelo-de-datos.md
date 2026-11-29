@@ -1,6 +1,6 @@
 # Modelo de datos
 
-Fuente de verdad: [`prisma/schema.prisma`](https://github.com/edelpinovs/PlataformaGestProdCientifica/blob/main/prisma/schema.prisma) (**19 modelos**). Esta página es un mapa; al cambiar el esquema, actualízala (ver [Cómo mantener la wiki](Como-mantener-la-wiki)). Corte: 12 de noviembre de 2026.
+Fuente de verdad: [`prisma/schema.prisma`](https://github.com/edelpinovs/PlataformaGestProdCientifica/blob/main/prisma/schema.prisma) (**<!-- cifra:modelos -->26<!-- /cifra --> modelos**). Esta página es un mapa; al cambiar el esquema, actualízala (ver [Cómo mantener la wiki](Como-mantener-la-wiki)). Corte: <!-- cifra:fecha -->29 de noviembre de 2026<!-- /cifra -->. El diagrama de abajo muestra los modelos principales de noviembre; faltan los más recientes (bitácora, invitaciones, áreas y subáreas, historiales). Se completa en la siguiente fase de la actualización de la wiki.
 
 ## Diagrama
 

@@ -1,15 +1,15 @@
 # Ingesta de convocatorias (M5)
 
-**Estado: parcial** · RF-016 a 019 (1/4) · liberación del SDD: **9 de noviembre** (vencida) · responsable I5, con apoyo de I2 · código en `src/app/convocatorias/` y `src/modules/convocatorias/` · acceso: Administrador y Coordinación.
+**Estado: completo** · RF-016 a 019 (4/4 con su issue cerrado) · liberación del SDD: **9 de noviembre** · responsable I5, con apoyo de I2 · código en `src/app/convocatorias/` y `src/modules/convocatorias/` · acceso: Administrador y Coordinación.
 
 La idea: Coordinación carga el **listado oficial de resultados** del SNII o PRODEP de un año; el sistema lo lee, lo cruza con el directorio de profesores, muestra un balance y, al confirmar, crea los reconocimientos.
 
 | RF | Qué pide | Estado |
 |---|---|---|
 | **RF-016** (CU-010) | Cargar el archivo oficial de resultados de una convocatoria | ✅ Hecho |
-| **RF-017** | Extraer del archivo CVU, código, nombre, nivel y vigencia de cada profesor | ⏳ Pendiente (#22) |
-| **RF-018** | Cruzar con el directorio de profesores activos; marcar «No aprobado» a quien participó y no aparece | ⏳ Pendiente (#23) |
-| **RF-019** | Pantalla de previsualización con el balance de promociones, renovaciones, nuevos ingresos y bajas, antes de confirmar | ⏳ Pendiente (#24) |
+| **RF-017** | Extraer del archivo CVU, código, nombre, nivel y vigencia de cada profesor | ✅ Hecho (#22) |
+| **RF-018** | Cruzar con el directorio de profesores activos; marcar «No aprobado» a quien participó y no aparece | ✅ Hecho (#23) |
+| **RF-019** | Pantalla de previsualización con el balance de promociones, renovaciones, nuevos ingresos y bajas, antes de confirmar | ✅ Hecho (#24) |
 
 ## Qué hay hoy (RF-016)
 
@@ -26,11 +26,10 @@ Los listados oficiales **no traen el Código CUValles**. El plan propone cruzar 
 ## Riesgos
 
 - El formato de los PDF cambia de un año a otro: Excel como formato principal y PDF con plantillas de extracción por convocatoria.
-- RF-017 a 019 siguen sin código en `main`; es el módulo con mayor riesgo de calendario (ver [Estado y seguimiento](Estado-y-seguimiento)).
+- RF-017 a 019 (lectura, cruce y previsualización) ya están integrados. Esta página describe todavía solo la carga (RF-016); su detalle se actualiza en la siguiente fase.
 
 ## Pendientes
 
-- Historial de cargas: hoy solo muestra 10 y no hay forma de ver el resto (issue #113).
 - Probar el borrado real contra Storage con una carga confirmada de demostración.
 
 Ver también: [Modelo de datos](Modelo-de-datos) · [Reconocimientos](Modulo-Reconocimientos).
