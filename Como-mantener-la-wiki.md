@@ -55,5 +55,7 @@ El script **no hace commit ni push**: la wiki es pública y no pasa por revisió
 | [Home](Home) y [Estado y seguimiento](Estado-y-seguimiento) | Al cerrar una liberación o cada semana, con la reunión del lunes |
 | [Decisiones](Decisiones) | Cuando entra una decisión nueva a `DECISIONES.md` |
 | [Modelo de datos](Modelo-de-datos) | Cuando cambia `prisma/schema.prisma` |
-| Páginas de módulo | Cuando un RF del módulo se cierra |
+| Páginas de módulo y [Administración](Modulo-Administracion) | Cuando un RF del módulo o una pantalla del panel se cierra |
+| [Pendientes y próximo semestre](Pendientes-y-proximo-semestre) | Al cerrar un hito o cuando cambia un bloqueo |
+| [Listados](Listados-busqueda-orden-y-paginacion) | Cuando cambia la regla D-009 o alguna de sus piezas |
 | [Presentaciones de avance](Presentaciones-de-avance) | Después de cada entrega |

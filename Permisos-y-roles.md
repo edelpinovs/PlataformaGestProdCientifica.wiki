@@ -24,8 +24,9 @@ Se declara en `src/modules/registry.ts` (campo `roles`):
 | `produccion` | Administrador, Coordinación |
 | `validacion` | Administrador, Coordinación, Docente |
 | `reportes` | Administrador, Coordinación |
+| `administracion` | Administrador |
 
-Dentro de un módulo puede haber reglas más finas: **configurar Scopus** es solo de Administrador (D-120) y **iniciar, reintentar o continuar búsquedas** es solo de Coordinación (D-121).
+Dentro de un módulo puede haber reglas más finas: **configurar Scopus** es solo de Administrador (D-120) y **iniciar, reintentar, continuar y cancelar búsquedas** es de Administrador y Coordinación (D-257, que reemplaza a D-121 en el rol; el Docente sigue sin escanear). El panel de [Administración](Modulo-Administracion) es solo del Administrador.
 
 ## Cómo se aplica
 

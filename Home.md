@@ -35,16 +35,18 @@ Detalle por módulo en [Estado y seguimiento](Estado-y-seguimiento).
 
 **Para quien usa el sistema**
 - [Guía de usuario por rol](Guia-de-usuario-por-rol)
-- Módulos: [Catálogos y Profesores](Modulo-Catalogos-y-Profesores) · [Reconocimientos SNII y PRODEP](Modulo-Reconocimientos) · [Cuerpos académicos](Modulo-Cuerpos-Academicos) · [Convocatorias](Modulo-Convocatorias) · [Motor de escaneo](Modulo-Motor-de-escaneo) · [Validación](Modulo-Validacion) · [Reportes](Modulo-Reportes)
+- Módulos: [Catálogos y Profesores](Modulo-Catalogos-y-Profesores) · [Reconocimientos SNII y PRODEP](Modulo-Reconocimientos) · [Cuerpos académicos](Modulo-Cuerpos-Academicos) · [Convocatorias](Modulo-Convocatorias) · [Motor de escaneo](Modulo-Motor-de-escaneo) · [Validación](Modulo-Validacion) · [Reportes](Modulo-Reportes) · [Administración](Modulo-Administracion)
+- [Listados: búsqueda, orden y paginación](Listados-busqueda-orden-y-paginacion)
 - [Preguntas frecuentes](Preguntas-frecuentes) · [Glosario](Glosario)
 
 **Para el equipo de desarrollo**
 - [Primeros pasos](Primeros-pasos) · [Flujo de trabajo](Flujo-de-trabajo) · [Arquitectura y stack](Arquitectura-y-stack)
 - [Modelo de datos](Modelo-de-datos) · [Permisos y roles](Permisos-y-roles) · [Base de datos compartida](Base-de-datos-compartida)
 - [Pauta visual y componentes](Pauta-visual-y-componentes) · [Pruebas y CI](Pruebas-y-CI) · [Operación y despliegue](Operacion-y-despliegue)
+- [Importación de datos reales](Importacion-de-datos-reales)
 
 **Memoria del proyecto**
-- [Decisiones](Decisiones) · [Estado y seguimiento](Estado-y-seguimiento) · [Plan y cronograma](Plan-y-cronograma) · [Presentaciones de avance](Presentaciones-de-avance)
+- [Decisiones](Decisiones) · [Estado y seguimiento](Estado-y-seguimiento) · [Plan y cronograma](Plan-y-cronograma) · [Pendientes y próximo semestre](Pendientes-y-proximo-semestre) · [Presentaciones de avance](Presentaciones-de-avance)
 
 ## Reglas que valen en toda la wiki
 
